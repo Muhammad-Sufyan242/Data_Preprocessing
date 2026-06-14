@@ -1,7 +1,7 @@
 # Data_Preprocessing
 End-to-end data preprocessing project for customer churn analysis. Covers data cleaning, missing value treatment, feature engineering, one-hot encoding, standard scaling, feature importance analysis, and preparation of high-quality datasets for machine learning models.
 Data Preprocessing for Customer Churn Prediction
-Overview
+**Overview**
 
 This project demonstrates a complete data preprocessing pipeline for customer churn prediction. The goal is to transform raw customer data into a clean, structured, and machine-learning-ready dataset using industry-standard data preprocessing techniques.
 
@@ -16,7 +16,7 @@ Select important features for machine learning
 Prepare data for churn prediction models
 Dataset Features
 
-The dataset contains customer-related information such as:
+_The dataset contains customer-related information such as:_
 
 CustomerID
 Age
@@ -31,16 +31,16 @@ Subscription Type
 Contract Length
 Churn
 Data Preprocessing Steps
-1. Data Cleaning
+**1. Data Cleaning**
 Removed duplicate records
 Checked data types
 Handled missing values
-2. Exploratory Data Analysis (EDA)
+**2. Exploratory Data Analysis (EDA)**
 Distribution analysis
 Count plots
 Correlation analysis
 Outlier detection
-3. Feature Engineering
+**3. Feature Engineering**
 Age Group Creation
 
 Created age categories:
@@ -61,7 +61,7 @@ Support Level Creation
 
 Generated support-level categories based on support call frequency.
 
-4. Encoding
+**4. Encoding**
 
 Applied One-Hot Encoding on categorical features:
 
@@ -70,7 +70,7 @@ Contract Length
 Age Group
 Tenure Category
 Support Level
-5. Feature Scaling
+**5. Feature Scaling**
 
 Applied StandardScaler on numerical features:
 
@@ -78,7 +78,7 @@ Usage Frequency
 Payment Delay
 Total Spend
 Last Interaction
-6. Feature Selection
+**6. Feature Selection**
 
 Feature importance analysis was performed using Random Forest.
 
@@ -114,7 +114,7 @@ The preprocessing pipeline successfully transformed raw customer data into a hig
 
 Author
 
-Sufyan
-
+**_Sufyan_**
+_
 BS Information Technology (BSIT)
-Aspiring Machine Learning Engineer
+Aspiring Machine Learning Engineer_
